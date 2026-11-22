@@ -283,3 +283,30 @@ on the release candidate.
 
 Each release runs the quality gate (backend tests, light audit, visual audit, launcher polish, clean-PC check) and
 ships to GitHub and itch. No release is tagged without being seen in the real game.
+
+## Direct route to 1.0.0 (owner decision, 2026-11-22; replaces the 0.19 to 0.22 release table above)
+
+No more public releases before 1.0.0. The work is done in a few days, about three sessions a day, and shipped as one
+global-grade 1.0.0. After 1.0.0 come small bug-fix releases as needed.
+
+- **Test builds:** release candidates are zips the owner sends testers by hand. Nothing is uploaded, so the in-game
+  updater never sees them and public players stay on 0.18.0 until 1.0.0.
+- **Must be in 1.0.0 (nothing deferred):** every bug-list fix; animation, tutorial and story film; about 40
+  obstacle types and a guardian beside every orb; level 15 rework; the owner's drawn levels and mechanisms.
+- **Timeline:** quality first, no date. A rolling estimate is kept here. The tag needs two test rounds (round 1 was
+  the tester's bug list) and the owner's go-ahead.
+- **Drawings late:** 1.0.0 waits for them. Everything else is built first and the tag is held.
+- **Already built on main (kept):** 13 music tracks, new sound effects and menu sounds, altitude sky, eight act skies
+  and weather, living title menu.
+
+Session order (each ends with tests, commit and push to main; gate and clean-PC check before any RC zip):
+1. Bug fixes: L5 no-backwards, tile-overlap scan, electric box, web reset, taunt rewrite and timing, smooth backgrounds.
+2. Animation and UI polish layer.
+3. Tutorial (ghost Trevor, PIP voice), story film, act intro cards.
+4. Tile catalogue, then obstacle push, part 1 (acts I-IV).
+5. Obstacle push, part 2 (acts V-VIII) and orb guardians.
+6. Level 15 rework and the difficulty pass.
+7. The owner's drawn levels and mechanisms (when the drawings arrive).
+8. Full gate, RC1 zip for testers.
+9. Round-2 fixes, RC2 if needed.
+10. Trailer, GIFs, itch and GitHub pages, then 1.0.0 only on the owner's go-ahead.
