@@ -310,3 +310,9 @@ Session order (each ends with tests, commit and push to main; gate and clean-PC 
 8. Full gate, RC1 zip for testers.
 9. Round-2 fixes, RC2 if needed.
 10. Trailer, GIFs, itch and GitHub pages, then 1.0.0 only on the owner's go-ahead.
+
+### More decisions (owner Q&A, 2026-11-22)
+- **Taunt tiers (per level, by attempts):** 1-5 teasing; 6-15 sarcastic roasts; 16-25 brutal and personal about skill and pride; 26+ the crazy tier, wild dark-humour monologues. Each card 4-5 s. 16+ rating, no slur-level swearing.
+- **Orb guardians:** brutal (expect 20+ deaths per orb in late acts). The owner's earlier fair-ragebait rule stays as the floor: every guardian still has a pattern that can be learned.
+- **New obstacles and tiles:** I write a catalogue of about 40 ideas (name, behaviour, act, tell); the owner ticks, changes or rejects each; the owner's drawings add the weird ones.
+- **Round-2 pass bar:** two testers finish all 40 levels without help.
